@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gaddha Sandeep | Developer Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Particles -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<!-- Typed -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<style>
+body{
+
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+  color:#ffffff;
+
+  scroll-behavior:smooth;
+
+}
+
+#particles-js{
+
+  position:fixed;
+
+  width:100%;
+
+  height:100%;
+  z-index:-1;
+}
+
+.neon{
+  color:white;
+  text-shadow:0 0 5px #00f7ff,0 0 15px #00f7ff,0 0 30px #00f7ff;
+}
+
+.section-card{
+  background:rgba(0,0,0,0.7);
+  padding:40px;
+  border-radius:15px;
+  margin-bottom:60px;
+  border:1px solid #00f7ff;
+}
+
+.section-title{
+  color:#00f7ff;
+  margin-bottom:30px;
+  text-align:center;
+}
+
+.skill-box{
+  background:rgba(0,247,255,0.1);
+  border:1px solid #00f7ff;
+  padding:10px;
+  border-radius:8px;
+  text-align:center;
+  margin:5px;
+}
+
+.btn-glow{
+  background:#00f7ff;
+  border:none;
+  color:#000;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn-glow:hover{
+  box-shadow:0 0 20px #00f7ff;
+  transform:scale(1.05);
+}
+
+.social-icon{
+  transition:0.3s;
+}
+
+.social-icon:hover{
+  color:#00f7ff !important;
+  transform:scale(1.3);
+  text-shadow:0 0 10px #00f7ff;
+}
+
+footer{
+  color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<!-- HERO -->
+<section class="vh-100 d-flex align-items-center text-center">
+<div class="container">
+<h1 class="display-3 fw-bold neon mb-3">Gaddha Sandeep</h1>
+<h3 class="text-info"><span id="typing"></span></h3>
+<a href="#skills" class="btn btn-glow mt-4">Explore More</a>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section class="container" id="skills" data-aos="fade-up">
+<div class="section-card">
+<h2 class="section-title">Technical Skills</h2>
+<div class="row">
+<div class="col-md-4"><div class="skill-box">HTML5</div></div>
+<div class="col-md-4"><div class="skill-box">CSS3</div></div>
+<div class="col-md-4"><div class="skill-box">Bootstrap</div></div>
+<div class="col-md-4"><div class="skill-box">JavaScript</div></div>
+<div class="col-md-4"><div class="skill-box">Java</div></div>
+<div class="col-md-4"><div class="skill-box">Git & GitHub</div></div>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section class="container" data-aos="fade-up">
+<div class="section-card text-center">
+<h2 class="section-title">Education</h2>
+<h4>Bachelor of Science (Computer Science)</h4>
+<p>Strong foundation in programming and web technologies.</p>
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="container" data-aos="fade-up">
+<div class="section-card">
+<h2 class="section-title">Certificates</h2>
+<div class="d-grid gap-3">
+<a href="#" class="btn btn-outline-info">HTML Certification</a>
+<a href="#" class="btn btn-outline-info">Bootstrap Certification</a>
+<a href="#" class="btn btn-outline-info">JavaScript Certification</a>
+<a href="#" class="btn btn-outline-info">Java Programming Certification</a>
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="container" data-aos="fade-up">
+<div class="section-card">
+<h2 class="section-title">Projects</h2>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card bg-dark text-light border-info h-100">
+<div class="card-body">
+<h5 class="text-info">Job Portal Website</h5>
+<p>Responsive job portal with category filters and animations.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card bg-dark text-light border-info h-100">
+<div class="card-body">
+<h5 class="text-info">Portfolio Website</h5>
+<p>Animated portfolio with particles & typing effects.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card bg-dark text-light border-info h-100">
+<div class="card-body">
+<h5 class="text-info">Student Management System</h5>
+<p>Java-based console application managing student data.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="container" data-aos="fade-up">
+<div class="section-card text-center">
+<h2 class="section-title">Contact Me</h2>
+<p>Open to internships, freelance & developer opportunities.</p>
+
+<form id="contact-form" class="row g-3 mt-3">
+<div class="col-md-6">
+<input type="text" name="user_name" class="form-control" placeholder="Your Name" required>
+</div>
+<div class="col-md-6">
+<input type="email" name="user_email" class="form-control" placeholder="Your Email" required>
+</div>
+<div class="col-12">
+<textarea name="message" rows="4" class="form-control" placeholder="Your Message" required></textarea>
+</div>
+<div class="col-12">
+<button type="submit" class="btn btn-glow w-100">Send Message</button>
+</div>
+</form>
+
+<!-- WhatsApp -->
+<div class="mt-4">
+<a href="https://wa.me/919876543210" target="_blank" class="btn btn-success fw-bold">
+💬 Chat on WhatsApp
+</a>
+</div>
+
+<!-- Social Icons -->
+<div class="mt-4 fs-3">
+<a href="#" class="me-3 text-info social-icon"><i class="bi bi-linkedin"></i></a>
+<a href="#" class="me-3 text-info social-icon"><i class="bi bi-github"></i></a>
+<a href="#" class="text-info social-icon"><i class="bi bi-envelope-fill"></i></a>
+</div>
+
+<!-- Google Map -->
+<div class="mt-4">
+<iframe src="https://www.google.com/maps?q=Kottapeta,India&output=embed"
+width="100%" height="250"
+style="border-radius:10px;border:0;"
+allowfullscreen="" loading="lazy"></iframe>
+</div>
+
+</div>
+</section>
+
+<footer class="text-center py-4">
+© 2026 Gaddha Sandeep | All Rights Reserved
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+<script>
+new Typed("#typing",{
+strings:["FrontEnd Developer","Web Developer","Java Developer"],
+typeSpeed:60,
+backSpeed:40,
+loop:true
+});
+</script>
+
+<script>
+particlesJS("particles-js",{
+particles:{
+number:{value:80},
+size:{value:3},
+color:{value:"#00f7ff"},
+line_linked:{enable:true,color:"#00f7ff"},
+move:{speed:2}
+}
+});
+</script>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+emailjs.init("YOUR_PUBLIC_KEY");
+})();
+
+document.getElementById("contact-form").addEventListener("submit", function(e){
+e.preventDefault();
+emailjs.sendForm("YOUR_SERVICE_ID","YOUR_TEMPLATE_ID",this)
+.then(function(){
+alert("Message Sent Successfully ✅");
+}, function(){
+alert("Failed to send ❌");
+});
+});
+</script>
+
+</body>
+</html>
